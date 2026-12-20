@@ -7,20 +7,30 @@ const middlewares = jsonServer.defaults();
 
 const port = process.env.PORT || 3000;
 
-// Custom routes
-const routes = {
-  '/dishes': '/movies',
-  '/dishes/:id': '/movies/:id',
-  '/leaders': '/cinemaStaff',
-  '/leaders/:id': '/cinemaStaff/:id',
-  '/comments': '/movieComments',
-  '/comments/:id': '/movieComments/:id'
-};
+// Redirect legacy endpoints to Cinema endpoints
+server.use((req, res, next) => {
+  const aliases = [
+    ['/dishes', '/movies'],
+    ['/leaders', '/cinemaStaff'],
+    ['/comments', '/movieComments']
+  ];
+
+  for (const [oldPath, newPath] of aliases) {
+    if (
+      req.path === oldPath ||
+      req.path.startsWith(oldPath + '/')
+    ) {
+      req.url = req.url.replace(oldPath, newPath);
+      break;
+    }
+  }
+
+  next();
+});
 
 server.use(middlewares);
-server.use(jsonServer.rewriter(routes));
 server.use(router);
 
 server.listen(port, () => {
-  console.log(`HaoLT Cinema JSON Server running on port ${port}`);
+  console.log(`HaoLT Cinema API running on port ${port}`);
 });
