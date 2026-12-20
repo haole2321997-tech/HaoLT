@@ -69,7 +69,39 @@
   ],
   "movieComments": [],
   "promotions": [],
-  "cinemaStaff": [],
+  
+"cinemaStaff": [
+  {
+    "id": 1,
+    "name": "Nguyễn Minh Anh",
+    "position": "Cinema Manager",
+    "department": "Management",
+    "email": "minhanh@haoltcinema.com",
+    "phone": "0901000001",
+    "image": "",
+    "description": "Quản lý hoạt động chung của HaoLT Cinema, giám sát chất lượng dịch vụ và điều phối nhân sự."
+  },
+  {
+    "id": 2,
+    "name": "Trần Quốc Bảo",
+    "position": "Customer Service Staff",
+    "department": "Customer Service",
+    "email": "quocbao@haoltcinema.com",
+    "phone": "0901000002",
+    "image": "",
+    "description": "Phụ trách hỗ trợ khách hàng, tư vấn lịch chiếu và giải đáp các vấn đề liên quan đến vé."
+  },
+  {
+    "id": 3,
+    "name": "Lê Thu Hà",
+    "position": "Ticketing Staff",
+    "department": "Ticketing",
+    "email": "thuha@haoltcinema.com",
+    "phone": "0901000003",
+    "image": "",
+    "description": "Phụ trách quy trình đặt vé, kiểm tra thông tin vé và hỗ trợ khách hàng tại quầy."
+  }
+]
   "feedback": [],
   "genres": [
     { "id": 1, "name": "Action" },
