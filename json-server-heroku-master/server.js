@@ -1,13 +1,22 @@
 
 const jsonServer = require('json-server');
+const path = require('path');
 
 const server = jsonServer.create();
-const router = jsonServer.router('db.json');
+const router = jsonServer.router(
+  path.join(__dirname, 'db.json')
+);
+
 const middlewares = jsonServer.defaults();
 
-const port = process.env.PORT || 3000;
+// Serve images from the public folder
+server.use(
+  require('express').static(
+    path.join(__dirname, 'public')
+  )
+);
 
-// Redirect legacy endpoints to Cinema endpoints
+// Legacy API aliases
 server.use((req, res, next) => {
   const aliases = [
     ['/dishes', '/movies'],
@@ -30,6 +39,8 @@ server.use((req, res, next) => {
 
 server.use(middlewares);
 server.use(router);
+
+const port = process.env.PORT || 3000;
 
 server.listen(port, () => {
   console.log(`HaoLT Cinema API running on port ${port}`);
