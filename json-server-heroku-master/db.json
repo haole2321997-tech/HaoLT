@@ -9,7 +9,7 @@
       "age": "T13",
       "rating": 8.7,
       "status": "Đang chiếu",
-      "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=900",
+      "image": "https://haolt.onrender.com/images/movie-1.jpg",
       "description": "Trong hành trình khám phá một thiên hà xa xôi, nhóm phi hành gia phát hiện tín hiệu bí ẩn có thể thay đổi tương lai nhân loại.",
       "cast": "Alex Morgan, Emma Lee, Daniel Park",
       "showtimes": ["09:00", "13:30", "16:45", "19:30", "21:45"]
@@ -22,7 +22,7 @@
       "age": "T16",
       "rating": 8.2,
       "status": "Đang chiếu",
-      "image": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?w=900",
+      "image": "https://haolt.onrender.com/images/movie-2.jpg",
       "description": "Một thị trấn nhỏ liên tục xuất hiện những sự kiện kỳ lạ vào lúc nửa đêm. Một phóng viên trẻ bắt đầu điều tra bí mật bị chôn giấu nhiều năm.",
       "cast": "Olivia Chen, Ryan Cole, Mia Tran",
       "showtimes": ["10:15", "14:00", "18:15", "20:30"]
@@ -35,7 +35,7 @@
       "age": "T13",
       "rating": 7.9,
       "status": "Đang chiếu",
-      "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=900",
+      "image": "https://haolt.onrender.com/images/movie-3.jpg",
       "description": "Hai người trẻ tình cờ gặp nhau trong một mùa hè bận rộn. Những cuộc gặp bất ngờ khiến họ nhìn thành phố, tình bạn và tình yêu theo một cách mới.",
       "cast": "Linh Nguyen, Noah Kim, Sophie Vu",
       "showtimes": ["08:45", "12:00", "15:30", "19:00"]
@@ -48,7 +48,7 @@
       "age": "P",
       "rating": 8.5,
       "status": "Sắp chiếu",
-      "image": "https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=900",
+      "image": "https://haolt.onrender.com/images/movie-4.jpg",
       "description": "Một chuyến phiêu lưu dưới đại dương đưa hai người bạn nhỏ đến với thế giới san hô rực rỡ và những sinh vật kỳ diệu.",
       "cast": "Luna Pham, Ben Ho, Anna Le",
       "showtimes": ["09:30", "13:00", "17:00"]
@@ -61,7 +61,7 @@
       "age": "T16",
       "rating": 8.0,
       "status": "Sắp chiếu",
-      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900",
+      "image": "https://haolt.onrender.com/images/movie-5.jpg",
       "description": "Một tay đua trẻ trở lại đường đua sau biến cố lớn. Để giành lấy cơ hội cuối cùng, anh phải vượt qua đối thủ mạnh nhất và nỗi sợ của chính mình.",
       "cast": "Chris Wong, David Ho, Kate Nguyen",
       "showtimes": ["11:00", "15:00", "20:00"]
