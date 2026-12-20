@@ -127,7 +127,34 @@
   }
 ]
 
-  "promotions": [],
+  
+"promotions": [
+  {
+    "id": 1,
+    "name": "Weekend Movie Deal",
+    "label": "WEEKEND",
+    "discount": 15,
+    "unit": "%",
+    "featured": true,
+    "description": "Giảm 15% giá vé xem phim vào thứ Bảy và Chủ Nhật.",
+    "conditions": "Áp dụng cho vé tiêu chuẩn. Không áp dụng đồng thời với ưu đãi khác.",
+    "startDate": "2026-12-01",
+    "endDate": "2027-03-31"
+  },
+  {
+    "id": 2,
+    "name": "Student Discount",
+    "label": "STUDENT",
+    "discount": 10000,
+    "unit": "VND",
+    "featured": false,
+    "description": "Ưu đãi giảm 10.000đ cho sinh viên khi xuất trình thẻ sinh viên hợp lệ.",
+    "conditions": "Áp dụng từ thứ Hai đến thứ Sáu.",
+    "startDate": "2026-12-01",
+    "endDate": "2027-06-30"
+  }
+]
+
   
 "cinemaStaff": [
   {
