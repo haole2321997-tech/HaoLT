@@ -67,7 +67,66 @@
       "showtimes": ["11:00", "15:00", "20:00"]
     }
   ],
-  "movieComments": []
+  
+"movieComments": [
+  {
+    "id": 1,
+    "movieId": "movie-1",
+    "rating": 5,
+    "comment": "Hình ảnh không gian vũ trụ rất đẹp. Nội dung hấp dẫn và có nhiều tình tiết bất ngờ.",
+    "author": "Minh Nguyen",
+    "date": "2026-12-10T09:30:00.000Z"
+  },
+  {
+    "id": 2,
+    "movieId": "movie-1",
+    "rating": 4,
+    "comment": "Phim có cốt truyện thú vị, phần âm thanh rất tốt.",
+    "author": "Thanh Tran",
+    "date": "2026-12-11T14:20:00.000Z"
+  },
+  {
+    "id": 3,
+    "movieId": "movie-2",
+    "rating": 5,
+    "comment": "Không khí hồi hộp từ đầu đến cuối. Rất đáng xem.",
+    "author": "Lan Pham",
+    "date": "2026-12-12T11:15:00.000Z"
+  },
+  {
+    "id": 4,
+    "movieId": "movie-2",
+    "rating": 4,
+    "comment": "Phần bí ẩn được xây dựng tốt, đoạn kết khá bất ngờ.",
+    "author": "Hoang Le",
+    "date": "2026-12-13T16:45:00.000Z"
+  },
+  {
+    "id": 5,
+    "movieId": "movie-3",
+    "rating": 5,
+    "comment": "Một bộ phim nhẹ nhàng, vui vẻ và rất phù hợp để xem cuối tuần.",
+    "author": "Mai Vu",
+    "date": "2026-12-14T08:00:00.000Z"
+  },
+  {
+    "id": 6,
+    "movieId": "movie-4",
+    "rating": 5,
+    "comment": "Hình ảnh đại dương nhiều màu sắc. Phù hợp cho cả gia đình.",
+    "author": "Ngoc Anh",
+    "date": "2026-12-15T10:30:00.000Z"
+  },
+  {
+    "id": 7,
+    "movieId": "movie-5",
+    "rating": 4,
+    "comment": "Nhịp phim nhanh, các cảnh đua xe rất hấp dẫn.",
+    "author": "Duc Nguyen",
+    "date": "2026-12-16T19:00:00.000Z"
+  }
+]
+
   "promotions": [],
   
 "cinemaStaff": [
